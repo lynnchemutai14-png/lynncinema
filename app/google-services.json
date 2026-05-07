@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "188691784608",
+    "project_id": "cinemaxx-lynn",
+    "storage_bucket": "cinemaxx-lynn.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188691784608:android:0466326757f8b3165c7ac5",
+        "android_client_info": {
+          "package_name": "com.lynn.cinemaxx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqKaWWJPlV1S-JyRmbxPQaGtUldouwhqk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
